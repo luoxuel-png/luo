@@ -1,1 +1,6 @@
-# luo
+# My First Repository
+
+Hi, I’m luoxuel-png!
+
+This is my first GitHub repository.  
+I’m learning how to use GitHub.  
